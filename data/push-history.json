@@ -2042,5 +2042,15 @@
     "selectedTheme": "team-collaboration",
     "status": "success",
     "createdAt": "2026-12-31T07:53:19.560Z"
+  },
+  {
+    "id": "push_1798790679659_78b10bac",
+    "date": "2027-01-01",
+    "skillName": "run",
+    "channel": "feishu",
+    "content": "🧠 今日精选 Skill：/run\n\n适合场景：\n- 想把项目直接跑起来看实际效果\n- 不想只靠看代码或测试判断改动是否生效\n\n推荐用法：\n/run\n\n为什么推荐：\n适合把“写完代码”推进到“真实跑起来看结果”这一步。\n\n使用入口：\n- Claude Code官方文档: https://code.claude.com/docs/en/commands.md\n\n关联技能：\nverify",
+    "selectedTheme": "learning-path",
+    "status": "success",
+    "createdAt": "2027-01-01T08:04:37.648Z"
   }
 ]
